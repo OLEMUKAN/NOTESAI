@@ -1,0 +1,6 @@
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\obj\Debug\net10.0-windows\StandardNotesAI.WPF.csproj.AssemblyReference.cache
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\obj\Debug\net10.0-windows\Views\QuickCaptureWindow.g.cs
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\obj\Debug\net10.0-windows\App.g.cs
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\obj\Debug\net10.0-windows\StandardNotesAI.WPF_MarkupCompile.cache
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\obj\Debug\net10.0-windows\StandardNotesAI.WPF_MarkupCompile.lref

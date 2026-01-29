@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StandardNotesAI.Core/StandardNotesAI.Core.csproj" />
+  <Project Path="StandardNotesAI.Infrastructure/StandardNotesAI.Infrastructure.csproj" />
+  <Project Path="StandardNotesAI.Tests/StandardNotesAI.Tests.csproj" />
+  <Project Path="StandardNotesAI.WPF/StandardNotesAI.WPF.csproj" />
+</Solution>

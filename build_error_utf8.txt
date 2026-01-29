@@ -1,0 +1,15 @@
+﻿  Determining projects to restore...
+  All projects are up-to-date for restore.
+  StandardNotesAI.Core -> D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\bin\Debug\net10.0\StandardNotesAI.Core.dll
+  StandardNotesAI.Infrastructure -> D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\bin\Debug\net10.0\StandardNotesAI.Infrastructure.dll
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\App.xaml.cs(12,28): error CS0104: 'Application' is an ambiguous reference between 'System.Windows.Forms.Application' and 'System.Windows.Application' [D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\StandardNotesAI.WPF_ctjhjhdl_wpftmp.csproj]
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\App.xaml.cs(45,13): error CS0246: The type or namespace name 'GlobalHotkeyService' could not be found (are you missing a using directive or an assembly reference?) [D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\StandardNotesAI.WPF_ctjhjhdl_wpftmp.csproj]
+
+Build FAILED.
+
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\App.xaml.cs(12,28): error CS0104: 'Application' is an ambiguous reference between 'System.Windows.Forms.Application' and 'System.Windows.Application' [D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\StandardNotesAI.WPF_ctjhjhdl_wpftmp.csproj]
+D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\App.xaml.cs(45,13): error CS0246: The type or namespace name 'GlobalHotkeyService' could not be found (are you missing a using directive or an assembly reference?) [D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.WPF\StandardNotesAI.WPF_ctjhjhdl_wpftmp.csproj]
+    0 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:01.99
