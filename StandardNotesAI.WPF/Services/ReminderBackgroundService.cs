@@ -21,7 +21,7 @@ public class ReminderBackgroundService : BackgroundService
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
         // Wait a bit on startup
-        await Task.Delay(TimeSpan.FromSeconds(10), stoppingToken);
+        await Task.Delay(TimeSpan.FromSeconds(5), stoppingToken);
 
         while (!stoppingToken.IsCancellationRequested)
         {
@@ -30,30 +30,26 @@ public class ReminderBackgroundService : BackgroundService
                 using (var scope = _serviceProvider.CreateScope())
                 {
                     var repo = scope.ServiceProvider.GetRequiredService<INoteRepository>();
-                    // Note: INotificationService is essentially the TrayIcon logic in App, 
-                    // or we can use the QuickCaptureWindow? 
-                    // For MVP simplicity, accessing App's NotifyIcon via Dispatcher.
+                    var notificationService = scope.ServiceProvider.GetService<INotificationService>();
                     
                     var notes = await repo.GetAllAsync();
-                    var pendingReminders = notes
-                        .Where(n => !n.IsCompleted && (n.Category == NoteCategory.Reminder || n.Category == NoteCategory.Todo))
+
+                    // Check for due reminders
+                    var dueNotes = notes
+                        .Where(n => !n.IsCompleted && n.ReminderTime.HasValue && n.ReminderTime.Value <= DateTime.UtcNow)
                         .ToList();
 
-                    if (pendingReminders.Any())
+                    foreach (var note in dueNotes)
                     {
-                        var randomNote = pendingReminders[new Random().Next(pendingReminders.Count)];
-                        
                         // Notify
                         System.Windows.Application.Current.Dispatcher.Invoke(() =>
                         {
-                            // Using reflection/access to App's NotifyIcon would be cleaner with a service,
-                            // but let's just use a simple MessageBox or Balloon if we can access it.
-                            // Better: Inject INotificationService implemented by App or a service.
-                            // I'll define `TrayNotificationService` properly.
-                            
-                            var notificationService = scope.ServiceProvider.GetService<INotificationService>();
-                            notificationService?.ShowNotification("Standard Notes AI Reminder", randomNote.Content);
+                            notificationService?.ShowNotification("Standard Notes AI Reminder", note.Content);
                         });
+
+                        // Clear reminder so we don't spam
+                        note.ReminderTime = null;
+                        await repo.UpdateAsync(note);
                     }
                 }
             }
@@ -62,8 +58,8 @@ public class ReminderBackgroundService : BackgroundService
                 // Log?
             }
 
-            // Check every 5 minutes
-            await Task.Delay(TimeSpan.FromMinutes(5), stoppingToken); 
+            // Check every 1 minute
+            await Task.Delay(TimeSpan.FromMinutes(1), stoppingToken);
         }
     }
 }

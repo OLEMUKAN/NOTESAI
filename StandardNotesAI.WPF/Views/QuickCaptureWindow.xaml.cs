@@ -1,4 +1,5 @@
 using StandardNotesAI.WPF.ViewModels;
+using System.ComponentModel;
 using System.Windows;
 
 namespace StandardNotesAI.WPF.Views;
@@ -11,13 +12,21 @@ public partial class QuickCaptureWindow : Window
         DataContext = viewModel;
         
         // Focus text box on show
-        this.Loaded += (s, e) => 
+        this.IsVisibleChanged += (s, e) =>
         {
-            var textBox = this.FindName("NoteBox") as System.Windows.Controls.TextBox; // Need to name it in XAML if checking manual focus, but autofocus via logic is better.
-            // Using logic in ViewModel or attached behavior is better, but this is MVP.
+            if (this.IsVisible)
+            {
+                NoteBox.Focus();
+            }
         };
        
         // Close action
         viewModel.OnRequestClose += () => this.Hide();
+    }
+
+    protected override void OnClosing(CancelEventArgs e)
+    {
+        e.Cancel = true;
+        this.Hide();
     }
 }

@@ -1,11 +1,23 @@
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\bin\Debug\net10.0\StandardNotesAI.Core.deps.json
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\bin\Debug\net10.0\StandardNotesAI.Core.dll
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\bin\Debug\net10.0\StandardNotesAI.Core.pdb
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\StandardNotesAI.Core.GeneratedMSBuildEditorConfig.editorconfig
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\StandardNotesAI.Core.AssemblyInfoInputs.cache
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\StandardNotesAI.Core.AssemblyInfo.cs
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\StandardNotesAI.Core.csproj.CoreCompileInputs.cache
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\StandardNotesAI.Core.dll
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\refint\StandardNotesAI.Core.dll
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\StandardNotesAI.Core.pdb
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Core\obj\Debug\net10.0\ref\StandardNotesAI.Core.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/bin/Debug/net10.0/StandardNotesAI.Core.deps.json
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/bin/Debug/net10.0/StandardNotesAI.Core.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/bin/Debug/net10.0/StandardNotesAI.Core.pdb
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.AssemblyInfoInputs.cache
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.AssemblyInfo.cs
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.csproj.CoreCompileInputs.cache
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/refint/StandardNotesAI.Core.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.pdb
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Core/obj/Debug/net10.0/ref/StandardNotesAI.Core.dll
+/app/StandardNotesAI.Core/bin/Debug/net10.0/StandardNotesAI.Core.deps.json
+/app/StandardNotesAI.Core/bin/Debug/net10.0/StandardNotesAI.Core.dll
+/app/StandardNotesAI.Core/bin/Debug/net10.0/StandardNotesAI.Core.pdb
+/app/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.GeneratedMSBuildEditorConfig.editorconfig
+/app/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.AssemblyInfoInputs.cache
+/app/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.AssemblyInfo.cs
+/app/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.csproj.CoreCompileInputs.cache
+/app/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.sourcelink.json
+/app/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.dll
+/app/StandardNotesAI.Core/obj/Debug/net10.0/refint/StandardNotesAI.Core.dll
+/app/StandardNotesAI.Core/obj/Debug/net10.0/StandardNotesAI.Core.pdb
+/app/StandardNotesAI.Core/obj/Debug/net10.0/ref/StandardNotesAI.Core.dll
