@@ -1,10 +1,12 @@
 using StandardNotesAI.Core.Enums;
+using StandardNotesAI.Core.Entities;
+using System.Threading.Tasks;
 
 namespace StandardNotesAI.Core.Interfaces;
 
 public interface IAICategorizationService
 {
-    Task<NoteCategory> CategorizeTextAsync(string text);
+    Task<NoteMetadata> CategorizeTextAsync(string text);
 }
 
 public interface INotificationService

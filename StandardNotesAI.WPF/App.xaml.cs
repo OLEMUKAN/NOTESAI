@@ -1,10 +1,11 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using StandardNotesAI.Core.Interfaces;
 using StandardNotesAI.Infrastructure.Data;
 using StandardNotesAI.Infrastructure.Services;
 using StandardNotesAI.WPF.Services;
 using StandardNotesAI.WPF.ViewModels;
+using StandardNotesAI.WPF.Views;
 using System.Windows;
 using Microsoft.EntityFrameworkCore;
 
@@ -29,10 +30,11 @@ public partial class App : Application
                 
                 // ViewModels
                 services.AddSingleton<MainViewModel>();
-                services.AddTransient<QuickCaptureViewModel>();
+                services.AddSingleton<QuickCaptureViewModel>();
 
                 // Windows (Self-registration for DI)
                 services.AddSingleton<MainWindow>();
+                services.AddSingleton<QuickCaptureWindow>();
                 
                 // Services
                 services.AddSingleton<TrayNotificationService>();
@@ -43,7 +45,6 @@ public partial class App : Application
     }
 
     private System.Windows.Forms.NotifyIcon? _notifyIcon;
-    private GlobalHotkeyService? _hotkeyService;
 
     protected override async void OnStartup(StartupEventArgs e)
     {
@@ -52,7 +53,7 @@ public partial class App : Application
         // Setup Tray Icon
         _notifyIcon = new System.Windows.Forms.NotifyIcon
         {
-            // Icon = System.Drawing.SystemIcons.Application, 
+            Icon = System.Drawing.SystemIcons.Application,
             Visible = true,
             Text = "Standard Notes AI"
         };
@@ -64,10 +65,6 @@ public partial class App : Application
 
         // Show Main Window
         ShowMainWindow();
-
-        // Register Hotkey (Delayed to ensure window handle exists, usually simpler to rely on MainWindow loaded, 
-        // but here we can just pass the MainWindow handle if visible, or a hidden window. 
-        // For MVP, we'll register in MainWindow.)
 
         base.OnStartup(e);
     }

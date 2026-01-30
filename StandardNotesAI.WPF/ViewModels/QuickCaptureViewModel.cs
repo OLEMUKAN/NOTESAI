@@ -28,12 +28,13 @@ public partial class QuickCaptureViewModel : ObservableObject
     {
         if (string.IsNullOrWhiteSpace(NoteContent)) return;
 
-        var category = await _categorizationService.CategorizeTextAsync(NoteContent);
+        var metadata = await _categorizationService.CategorizeTextAsync(NoteContent);
         
         var note = new Note 
         { 
             Content = NoteContent, 
-            Category = category,
+            Category = metadata.Category,
+            ReminderTime = metadata.ReminderTime,
             CreatedAt = DateTime.UtcNow
         };
 

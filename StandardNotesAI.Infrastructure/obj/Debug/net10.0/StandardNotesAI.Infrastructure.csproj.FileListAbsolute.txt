@@ -1,15 +1,31 @@
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\bin\Debug\net10.0\StandardNotesAI.Infrastructure.deps.json
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\bin\Debug\net10.0\StandardNotesAI.Infrastructure.dll
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\bin\Debug\net10.0\StandardNotesAI.Infrastructure.pdb
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\bin\Debug\net10.0\StandardNotesAI.Core.dll
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\bin\Debug\net10.0\StandardNotesAI.Core.pdb
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\StandardNotesAI.Infrastructure.csproj.AssemblyReference.cache
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\StandardNotesAI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\StandardNotesAI.Infrastructure.AssemblyInfoInputs.cache
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\StandardNotesAI.Infrastructure.AssemblyInfo.cs
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\StandardNotesAI.Infrastructure.csproj.CoreCompileInputs.cache
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\Standard.9CF94910.Up2Date
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\StandardNotesAI.Infrastructure.dll
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\refint\StandardNotesAI.Infrastructure.dll
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\StandardNotesAI.Infrastructure.pdb
-D:\PROJECTS\MINE\New folder\StandardNotesAI\StandardNotesAI.Infrastructure\obj\Debug\net10.0\ref\StandardNotesAI.Infrastructure.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Infrastructure.deps.json
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Infrastructure.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Infrastructure.pdb
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Core.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Core.pdb
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.csproj.AssemblyReference.cache
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.AssemblyInfoInputs.cache
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.AssemblyInfo.cs
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.csproj.CoreCompileInputs.cache
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/Standard.9CF94910.Up2Date
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/refint/StandardNotesAI.Infrastructure.dll
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.pdb
+D:/PROJECTS/MINE/New folder/StandardNotesAI/StandardNotesAI.Infrastructure/obj/Debug/net10.0/ref/StandardNotesAI.Infrastructure.dll
+/app/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Infrastructure.deps.json
+/app/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Infrastructure.dll
+/app/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Infrastructure.pdb
+/app/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Core.dll
+/app/StandardNotesAI.Infrastructure/bin/Debug/net10.0/StandardNotesAI.Core.pdb
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.csproj.AssemblyReference.cache
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.AssemblyInfoInputs.cache
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.AssemblyInfo.cs
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.csproj.CoreCompileInputs.cache
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.sourcelink.json
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/Standard.9CF94910.Up2Date
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.dll
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/refint/StandardNotesAI.Infrastructure.dll
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/StandardNotesAI.Infrastructure.pdb
+/app/StandardNotesAI.Infrastructure/obj/Debug/net10.0/ref/StandardNotesAI.Infrastructure.dll
